@@ -1,3 +1,5 @@
 # Archivos de configuracion encriptados - NO convertir saltos de linea
+catalog_v3.hxc3 binary
+new -text
 Update -text
 *.json -text
